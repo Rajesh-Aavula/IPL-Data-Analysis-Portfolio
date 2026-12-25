@@ -1,124 +1,123 @@
 # 🏏 IPL Data Analysis Portfolio
-An end-to-end IPL Data Analysis project using **Microsoft Excel, MySQL, and Power BI** to explore match statistics, team performance, player achievements, and match trends.
-
 ## 📌 Project Overview
-This project analyzes Indian Premier League (IPL) match and ball-by-ball delivery data to identify meaningful insights through data analysis and visualization.
-The project follows three major stages:
-- Data analysis using Microsoft Excel
-- SQL-based analysis using MySQL
-- Interactive dashboard development using Power BI
+This project presents an end-to-end analysis of the Indian Premier League (IPL) using Microsoft Excel, MySQL, and Power BI.
+The objective is to analyze IPL match and ball-by-ball data, identify performance trends, evaluate team and player statistics, and present meaningful insights through interactive dashboards.
 
 ## 🛠️ Tools & Technologies
 | Tool | Purpose |
 |---|---|
-| Microsoft Excel | Data analysis, PivotTables and dashboard |
-| MySQL | Data querying and analysis |
-| Power BI | Interactive data visualization |
+| Microsoft Excel | Data analysis and dashboard creation |
+| MySQL | Database management and SQL analysis |
+| Power BI | Interactive dashboard development |
 | Power Query | Data transformation |
-| DAX | Measures and calculated columns |
+| DAX | Calculated measures and columns |
 
 ## 📂 Project Structure
+
 ```text
 IPL-Data-Analysis-Portfolio/
 │
 ├── Excel/
+│   ├── README.md
 │   └── IPLMatches_Analysis.xlsx
 │
 ├── SQL/
+│   ├── README.md
 │   └── IPL_SQL_Analysis.sql
 │
 ├── PowerBI/
+│   ├── README.md
 │   └── IPL_Analysis_Dashboard_Professional.pbix
 │
 ├── Datasets/
+│   └── README.md
 │
 ├── Dashboard_Screenshots/
+│   ├── README.md
 │   ├── Excel_Dashboard.png
 │   └── IPL_Dashboard.pdf
 │
 ├── Documentation/
+│   ├── README.md
+│   └── Project_Documentation.md
 │
 └── README.md
 ```
 
 ## 📊 1. Excel Analysis
-Performed exploratory data analysis using Excel.
-Key activities:
-- Data validation and quality checks
-- PivotTables and PivotCharts
-- Season-wise match analysis
-- Team-wise wins analysis
-- Toss decision and toss impact analysis
-- Player performance analysis
-- Venue and match result analysis
-- Excel dashboard with KPI cards and charts
+- Analyzed IPL match data.
+- Performed data validation and cleaning checks.
+- Created Pivot Tables and charts.
+- Developed an Excel dashboard with key performance indicators.
 
-## 🗄️ 2. SQL Analysis – MySQL
-Created and executed **41 SQL analysis queries** using MySQL.
-Topics covered:
-- SELECT, WHERE and GROUP BY
-- Aggregate functions
-- Joins
-- Subqueries and CTEs
-- CASE statements
-- Team performance analysis
-- Top run scorers and wicket takers
-- Batting first vs chasing
-- Player and match statistics
-- Data validation and integrity checks
+**Project file:** [Download Excel Analysis Workbook](Excel/IPLMatches_Analysis.xlsx)
+
+## 🗄️ 2. SQL Analysis
+- Created and worked with the IPLAnalysis database.
+- Imported match and delivery datasets.
+- Performed data analysis using SQL.
+- Used JOINs, GROUP BY, subqueries, CTEs, window functions, and aggregate functions.
+- Prepared 41 SQL queries to extract meaningful insights.
+
+**Project file:** [View SQL Analysis](SQL/IPL_SQL_Analysis.sql)
 
 ## 📈 3. Power BI Dashboard
-Developed a two-page interactive IPL dashboard.
+Developed a two-page interactive dashboard.
 
-**Page 1 – IPL Performance Overview**
-- Total matches, teams, venues and seasons
-- Season-wise matches
-- Team wins
-- Toss decision and toss impact
-- Top venues
-- Player of the Match awards
-- Super Over and match result analysis
+**Page 1: IPL Performance Overview**
+- Total matches and key statistics.
+- Team wins analysis.
+- Toss decision analysis.
+- Match results and venue analysis.
+- Player of the Match insights.
 
-**Page 2 – Detailed Analysis**
-- Batting first vs chasing
-- Top run scorers
-- Top wicket takers
-- Top six hitters
-- Top four hitters
-- Season and winning team filters
+**Page 2: IPL Detailed Analysis**
+- Batting first vs chasing analysis.
+- Top run scorers.
+- Top wicket takers.
+- Most sixes and fours.
+- Interactive filters and slicers.
 
-## 🔍 Key Project Findings
-- Total matches analyzed: **1,095**
-- Total delivery records: **260,920**
-- Unique teams: **19**
-- Unique venues: **58**
-- Seasons covered: **17**
-- Average runs per match: **317.59**
-- Fielding was selected in **704 tosses**.
-- Chasing teams won **590 matches**, compared with 500 wins for teams batting first, based on the analysis classification.
+**Project files:**
+- [Download Power BI Dashboard (.pbix)](PowerBI/IPL_Analysis_Dashboard_Professional.pbix)
+- [View Complete Power BI Dashboard (PDF)](Dashboard_Screenshots/IPL_Dashboard.pdf)
 
-## 🖼️ Dashboard Previews
+## 🖼️ Dashboard Preview
 ### Excel Dashboard
 ![Excel Dashboard](Dashboard_Screenshots/Excel_Dashboard.png)
-
 ### Power BI Dashboard
-Dashboard_Screenshots/IPL_Dashboard.pdf
+[View Both Power BI Dashboard Pages (PDF)](Dashboard_Screenshots/IPL_Dashboard.pdf)
 
-## 📁 Project Files
+## 🔍 Key Project Findings
+| Metric | Result |
+|---|---:|
+| Total Matches | 1,095 |
+| Total Deliveries | 260,920 |
+| Teams | 19 |
+| Venues | 58 |
+| Seasons | 17 |
+| Average Runs per Match | 317.59 |
+| Matches Won by Mumbai Indians | 144 |
+| Toss Decisions: Field | 704 |
+| Matches Won While Chasing | 590 |
+| Matches Won While Batting First | 500 |
+
+## 📁 Project Documentation
 For detailed information about the project workflow, objectives, data validation, technologies, and findings:
-Read Project Documentation
+[Read Project Documentation](Documentation/Project_Documentation.md)
 
 ## 🎯 Skills Demonstrated
-- Data Cleaning and Validation
-- Exploratory Data Analysis
-- SQL Query Writing
-- Data Modeling
-- DAX Calculations
+- Data Analysis
+- Microsoft Excel
+- SQL and MySQL
 - Data Visualization
+- Power BI
+- Data Cleaning and Validation
 - Dashboard Development
 - Analytical Thinking
 
 ## 👨‍💻 Author
 **Rajesh Aavula**
+
 Aspiring Data Analyst
 
