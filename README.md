@@ -102,7 +102,7 @@ Developed a two-page interactive IPL dashboard.
 ![Excel Dashboard](Dashboard_Screenshots/Excel_Dashboard.png)
 
 ### Power BI Dashboard
-[View the complete two-page Power BI dashboard (PDF)](Dashboard_Screenshots/IPL_Dashboard.pdf)
+[View Power BI Dashboard (PDF)](Dashboard_Screenshots/IPL_Dashboard.pdf)]
 
 ## 📁 Project Files
 - [Excel Analysis](Excel/IPLMatches_Analysis.xlsx)
