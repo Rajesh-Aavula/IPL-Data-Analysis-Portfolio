@@ -84,7 +84,7 @@ Developed a two-page interactive dashboard.
 
 ## 🖼️ Dashboard Preview
 ### Excel Dashboard
-![Excel Dashboard](Dashboard_Screenshots/Excel_Dashboard.png)
+![Excel dashboard](Dashboard_Screenshots/Excel_dashboard.png)
 ### Power BI Dashboard
 [View Both Power BI Dashboard Pages (PDF)](Dashboard_Screenshots/IPL_Dashboard.pdf)
 
