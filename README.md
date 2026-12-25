@@ -76,10 +76,8 @@ Developed a two-page interactive IPL dashboard.
 - Top wicket takers.
 - Most sixes and fours.
 - Interactive filters and slicers.
-
-**Dashboard file:** [Download Power BI Dashboard (.pbix)](PowerBI/IPL_Analysis_Dashboard_Professional.pbix)
-
-**PDF report:** [View Complete Power BI Dashboard](https://github.com/Rajesh-Aavula/IPL-Data-Analysis-Portfolio/blob/main/Dashboard_Screenshots/Powerbi_Dashboard.pdf)
+- 
+**Dashboard file:** [View Complete Power BI Dashboard](https://github.com/Rajesh-Aavula/IPL-Data-Analysis-Portfolio/blob/main/Dashboard_Screenshots/Powerbi_Dashboard.pdf)
 
 ## 🖼️ Dashboard Preview
 ### Excel Dashboard
