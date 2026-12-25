@@ -88,7 +88,6 @@ The following checks were completed:
 ## 8. Final Outcome
 
 Successfully developed an end-to-end IPL analytics project using Excel, MySQL, and Power BI.
-
 The project demonstrates practical skills in data analysis, SQL querying, data validation, data modeling, DAX, and dashboard development.
 
 ## 9. Author
