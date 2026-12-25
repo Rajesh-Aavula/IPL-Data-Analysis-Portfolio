@@ -81,7 +81,7 @@ Developed a two-page interactive IPL dashboard.
 
 ## 🖼️ Dashboard Preview
 ### Excel Dashboard
-![Excel Dashboard](https://github.com/Rajesh-Aavula/IPL-Data-Analysis-Portfolio/blob/main/Dashboard_Screenshots/Excel_dashboard.png)
+[View Excel Dashboard Preview](https://github.com/Rajesh-Aavula/IPL-Data-Analysis-Portfolio/blob/main/Dashboard_Screenshots/Excel_dashboard.png)
 
 ### Power BI Dashboard
 [View Both Power BI Dashboard Pages (PDF)](https://github.com/Rajesh-Aavula/IPL-Data-Analysis-Portfolio/blob/main/Dashboard_Screenshots/Powerbi_Dashboard.pdf)
