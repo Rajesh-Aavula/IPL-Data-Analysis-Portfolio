@@ -102,13 +102,11 @@ Developed a two-page interactive IPL dashboard.
 ![Excel Dashboard](Dashboard_Screenshots/Excel_Dashboard.png)
 
 ### Power BI Dashboard
-[View Power BI Dashboard (PDF)](Dashboard_Screenshots/IPL_Dashboard.pdf)
+Dashboard_Screenshots/IPL_Dashboard.pdf
 
 ## 📁 Project Files
-- [Excel Analysis](Excel/IPLMatches_Analysis.xlsx)
-- [SQL Analysis – 41 Queries](SQL/IPL_SQL_Analysis.sql)
-- [Power BI Dashboard](PowerBI/IPL_Analysis_Dashboard_Professional.pbix)
-- [Dashboard Screenshots](Dashboard_Screenshots/)
+For detailed information about the project workflow, objectives, data validation, technologies, and findings:
+Read Project Documentation
 
 ## 🎯 Skills Demonstrated
 - Data Cleaning and Validation
@@ -122,5 +120,5 @@ Developed a two-page interactive IPL dashboard.
 
 ## 👨‍💻 Author
 **Rajesh Aavula**
-Aspiring Data Analyst | Excel | MySQL | Power BI | Python
+Aspiring Data Analyst
 
